@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lionetti Gomme – Gommista e officina</title>
+<meta name="description" content="Cambio gomme stagionale, assetto, tagliandi e deposito gomme. Prenota online: ti richiamiamo noi per confermare l'orario.">
+<meta name="theme-color" content="#F4EFE6">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<!-- I testi tra [PARENTESI QUADRE] sono dati dell'officina ancora da inserire. -->
+
+<header class="site-header" id="top">
+  <div class="container site-header__inner">
+    <a class="brand" href="#top">
+      <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="#C2541B" stroke-width="2.5"><circle cx="16" cy="16" r="13"/><circle cx="16" cy="16" r="5.5"/><path d="M16 3v5M16 24v5M3 16h5M24 16h5"/></svg>
+      <span>Lionetti Gomme</span>
+    </a>
+    <nav class="nav" aria-label="Principale">
+      <a href="#servizi">Servizi</a>
+      <a href="#misura">Leggi la misura</a>
+      <a href="#faq">Domande</a>
+      <a href="#contatti">Orari e contatti</a>
+      <a class="btn btn--primary btn--small" href="#prenota">Prenota online</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="container hero">
+  <div class="hero__text">
+    <p class="eyebrow">Gommista e officina · [ZONA / CITTÀ]</p>
+    <h1>Le tue gomme, in mani che conosci.</h1>
+    <p class="hero__lead">Cambio stagionale, assetto, tagliandi e deposito gomme. Scegli servizio e giorno qui sotto: ti richiamiamo noi per confermare l'orario.</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#prenota" data-book="Cambio gomme stagionale">Prenota il cambio gomme</a>
+      <a class="btn btn--outline" href="#contatti">Orari e indirizzo</a>
+    </div>
+  </div>
+  <!-- Foto: sostituire il div con <img class="picture picture--hero" src="assets/officina.jpg" alt="…"> -->
+  <div class="picture picture--hero">Foto dell'officina</div>
+</section>
+
+<section class="season" aria-label="Stagione delle gomme">
+  <div class="container season__inner">
+    <div class="season__info">
+      <p class="season__days" id="season-days"></p>
+      <div class="season__text">
+        <p class="season__title" id="season-title">Cambio gomme stagionale</p>
+        <p id="season-text">Dal 15 novembre al 15 aprile, sulle strade con ordinanza, servono gomme invernali o catene a bordo.</p>
+      </div>
+    </div>
+    <a class="btn btn--dark" href="#prenota" data-book="Cambio gomme stagionale">Prenota il cambio</a>
+  </div>
+</section>
+
+<section class="container services" id="servizi">
+  <div class="services__head">
+    <h2>Cosa facciamo</h2>
+    <div class="tabs" role="tablist" aria-label="Servizi">
+      <button type="button" role="tab" id="tab-gomme" aria-controls="panel-gomme" aria-selected="true">Pneumatici</button>
+      <button type="button" role="tab" id="tab-officina" aria-controls="panel-officina" aria-selected="false" tabindex="-1">Officina</button>
+      <button type="button" role="tab" id="tab-deposito" aria-controls="panel-deposito" aria-selected="false" tabindex="-1">Deposito gomme</button>
+    </div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="panel-gomme" aria-labelledby="tab-gomme">
+    <div class="panel__intro">
+      <h3>Pneumatici</h3>
+      <p>Montaggio, equilibratura e controllo per auto, SUV e furgoni. Ti diciamo con franchezza se le gomme reggono un’altra stagione.</p>
+      <a class="btn btn--primary" href="#prenota" data-book="Cambio gomme stagionale">Prenota il cambio gomme</a>
+    </div>
+    <ul class="checklist">
+      <li>Cambio gomme stagionale</li>
+      <li>Montaggio ed equilibratura</li>
+      <li>Riparazione forature</li>
+      <li>Convergenza e assetto</li>
+      <li>Controllo pressione e usura</li>
+    </ul>
+  </div>
+
+  <div class="panel" role="tabpanel" id="panel-officina" aria-labelledby="tab-officina" hidden>
+    <div class="panel__intro">
+      <h3>Officina</h3>
+      <p>La manutenzione di tutti i giorni, fatta bene e senza giri inutili.</p>
+      <a class="btn btn--primary" href="#prenota" data-book="Tagliando">Prenota un tagliando</a>
+    </div>
+    <ul class="checklist">
+      <li>Tagliando</li>
+      <li>Freni: pastiglie e dischi</li>
+      <li>Batteria</li>
+      <li>Ammortizzatori</li>
+      <li>Diagnosi delle spie sul cruscotto</li>
+    </ul>
+  </div>
+
+  <div class="panel" role="tabpanel" id="panel-deposito" aria-labelledby="tab-deposito" hidden>
+    <div class="panel__intro">
+      <h3>Deposito gomme</h3>
+      <p>Lasci qui il treno di gomme che non usi: al prossimo cambio lo ritrovi pronto da montare.</p>
+      <a class="btn btn--primary" href="#prenota" data-book="Cambio gomme stagionale">Prenota il deposito</a>
+    </div>
+    <ul class="checklist">
+      <li>Gomme etichettate con la tua targa</li>
+      <li>Conservate al riparo da luce e umidità</li>
+      <li>Controllo usura prima del rimontaggio</li>
+      <li>Costo a stagione: [PREZZO]</li>
+    </ul>
+  </div>
+</section>
+
+<section class="size" id="misura">
+  <div class="container size__inner">
+    <div class="size__head">
+      <h2>Leggi la misura delle tue gomme</h2>
+      <p>La trovi stampata sul fianco della gomma. Imposta i valori, oppure tocca una parte del codice per sapere cosa significa.</p>
+    </div>
+    <div class="size__grid">
+      <div class="size__controls">
+        <div class="code" role="group" aria-label="Codice della gomma">
+          <button type="button" data-part="w" aria-pressed="true">205</button>
+          <button type="button" data-part="r" aria-pressed="false">/55</button>
+          <button type="button" data-part="d" aria-pressed="false">R16</button>
+          <button type="button" data-part="li" aria-pressed="false">91</button>
+          <button type="button" data-part="sr" aria-pressed="false">V</button>
+        </div>
+        <div class="size__info" aria-live="polite">
+          <p class="size__info-label" id="info-label"></p>
+          <p class="size__info-text" id="info-text"></p>
+        </div>
+        <div class="size__selects">
+          <label>Larghezza <select data-size="w"></select></label>
+          <label>Spalla % <select data-size="r"></select></label>
+          <label>Cerchio " <select data-size="d"></select></label>
+          <label>Carico <select data-size="li"></select></label>
+          <label>Velocità <select data-size="sr"></select></label>
+        </div>
+      </div>
+      <div class="size__result">
+        <svg class="tire" id="tire" role="img" aria-label="Sezione della gomma in scala" viewBox="0 0 240 240">
+          <circle id="tire-outer" cx="120" cy="120" r="76" fill="#3A322C" stroke="#E07A45" stroke-width="4"/>
+          <circle id="tire-rim" cx="120" cy="120" r="49" fill="#BFB3A5"/>
+          <circle id="tire-rim-inner" cx="120" cy="120" r="41" fill="none" stroke="#6B5E52" stroke-width="2"/>
+          <circle cx="120" cy="120" r="14" fill="#211C18"/>
+        </svg>
+        <dl class="specs">
+          <dt>Diametro totale</dt><dd id="spec-dia"></dd>
+          <dt>Altezza spalla</dt><dd id="spec-side"></dd>
+          <dt>Cerchio</dt><dd id="spec-rim"></dd>
+          <dt>Carico per gomma</dt><dd id="spec-load"></dd>
+          <dt>Velocità massima</dt><dd id="spec-speed"></dd>
+        </dl>
+        <a class="btn btn--light" href="#prenota" id="use-size">Prenota con questa misura</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container booking" id="prenota">
+  <div class="booking__intro">
+    <h2>Prenota in quattro passi</h2>
+    <p>Scegli cosa ti serve e quando passi. Non paghi nulla online: ti chiamiamo per confermare orario e prezzo.</p>
+    <ol class="steps" id="steps">
+      <li><span>1</span>Servizio</li>
+      <li><span>2</span>Veicolo</li>
+      <li><span>3</span>Giorno</li>
+      <li><span>4</span>Contatti</li>
+    </ol>
+  </div>
+
+  <form class="booking__card" id="booking-form" novalidate>
+    <noscript><p>Per prenotare online serve JavaScript. Puoi sempre chiamarci: trovi il numero in <a href="#contatti">Orari e contatti</a>.</p></noscript>
+
+    <div class="step" data-step="1" hidden>
+      <div class="step__title">
+        <h3 tabindex="-1">Di cosa hai bisogno?</h3>
+        <p>Puoi sceglierne più di uno.</p>
+      </div>
+      <div class="chips" id="chips-services" role="group" aria-label="Servizi"></div>
+      <div class="step__nav step__nav--end">
+        <button type="button" class="btn btn--primary" id="next-1" data-go="2">Avanti</button>
+      </div>
+    </div>
+
+    <div class="step" data-step="2" hidden>
+      <h3 tabindex="-1">Che veicolo è?</h3>
+      <div class="chips" id="chips-vehicle" role="group" aria-label="Veicolo"></div>
+      <div class="step__size">
+        <p class="step__label">Misura delle gomme</p>
+        <div class="chips" id="chips-size" role="group" aria-label="Misura delle gomme"></div>
+        <p class="step__hint">Per cambiarla usa <a href="#misura">il lettore della misura</a> qui sopra.</p>
+      </div>
+      <div class="step__nav">
+        <button type="button" class="btn btn--outline" data-go="1">Indietro</button>
+        <button type="button" class="btn btn--primary" data-go="3">Avanti</button>
+      </div>
+    </div>
+
+    <div class="step" data-step="3" hidden>
+      <h3 tabindex="-1">Quando passi?</h3>
+      <div class="days" id="chips-day" role="group" aria-label="Giorno"></div>
+      <div class="chips" id="chips-half" role="group" aria-label="Fascia oraria"></div>
+      <div class="step__nav">
+        <button type="button" class="btn btn--outline" data-go="2">Indietro</button>
+        <button type="button" class="btn btn--primary" data-go="4">Avanti</button>
+      </div>
+    </div>
+
+    <div class="step step--contacts" data-step="4" hidden>
+      <h3 tabindex="-1">Come ti richiamiamo?</h3>
+      <div class="fields">
+        <label>Nome <input type="text" name="nome" id="field-name" autocomplete="name"></label>
+        <label>Telefono <input type="tel" name="telefono" id="field-phone" autocomplete="tel"></label>
+      </div>
+      <dl class="summary">
+        <dt>Servizi</dt><dd id="sum-services"></dd>
+        <dt>Veicolo</dt><dd id="sum-vehicle"></dd>
+        <dt>Misura</dt><dd id="sum-size"></dd>
+        <dt>Quando</dt><dd id="sum-when"></dd>
+      </dl>
+      <p class="form-error" id="form-error" role="alert" hidden></p>
+      <div class="step__nav">
+        <button type="button" class="btn btn--outline" data-go="3">Indietro</button>
+        <button type="submit" class="btn btn--primary" id="submit">Invia richiesta</button>
+      </div>
+    </div>
+
+    <div class="step step--done" data-step="5" hidden>
+      <span class="done-icon"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+      <h3 tabindex="-1">Richiesta inviata</h3>
+      <p id="done-text"></p>
+      <button type="button" class="btn btn--outline" id="reset">Nuova richiesta</button>
+    </div>
+  </form>
+</section>
+
+<section class="faq" id="faq">
+  <h2>Domande frequenti</h2>
+  <div class="faq__list">
+    <div class="faq__item">
+      <h3><button type="button" aria-expanded="true" aria-controls="faq-1">Quando servono le gomme invernali?</button></h3>
+      <p id="faq-1">Dal 15 novembre al 15 aprile, sulle strade dove c’è l’ordinanza, servono gomme invernali montate o catene a bordo. Le invernali puoi montarle già dal 15 ottobre e tenerle fino al 15 maggio.</p>
+    </div>
+    <div class="faq__item">
+      <h3><button type="button" aria-expanded="false" aria-controls="faq-2">Come capisco se le gomme sono da cambiare?</button></h3>
+      <p id="faq-2" hidden>Per legge il battistrada deve essere alto almeno 1,6 mm. Già sotto i 3 mm d’estate e i 4 mm d’inverno la gomma tiene meno sul bagnato: passa e lo misuriamo insieme.</p>
+    </div>
+    <div class="faq__item">
+      <h3><button type="button" aria-expanded="false" aria-controls="faq-3">Quanto costa il cambio stagionale?</button></h3>
+      <p id="faq-3" hidden>[PREZZO AUTO] per un’auto e [PREZZO SUV/FURGONE] per SUV e furgoni. [COSA È COMPRESO NEL PREZZO]</p>
+    </div>
+    <div class="faq__item">
+      <h3><button type="button" aria-expanded="false" aria-controls="faq-4">Serve l’appuntamento?</button></h3>
+      <p id="faq-4" hidden>[DA DEFINIRE: per esempio, per il cambio stagionale sì, per una foratura puoi passare senza.]</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="contacts" id="contatti">
+  <section class="container contacts__grid" aria-labelledby="contatti-titolo">
+    <div class="contacts__info">
+      <h2 id="contatti-titolo">Orari e contatti</h2>
+      <div class="contacts__list">
+        <p>
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span>[INDIRIZZO, CAP CITTÀ]</span>
+        </p>
+        <p>
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a1 1 0 01-1 1A16 16 0 014 5a1 1 0 011-1z"/></svg>
+          <!-- Con il numero vero: <a href="tel:+39…">…</a> -->
+          <span>[TELEFONO]</span>
+        </p>
+        <p>
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M4 20l1.4-4A8 8 0 1112 20a8 8 0 01-3.9-1z"/></svg>
+          <!-- Con il numero vero: <a href="https://wa.me/39…">…</a> -->
+          <span>WhatsApp: [NUMERO WHATSAPP]</span>
+        </p>
+      </div>
+      <table class="hours" aria-label="Orari di apertura">
+        <tbody>
+          <tr><th scope="row">Lunedì – venerdì</th><td>[ORARIO]</td></tr>
+          <tr><th scope="row">Sabato</th><td>[ORARIO]</td></tr>
+          <tr><th scope="row">Domenica</th><td>[ORARIO]</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="picture picture--map">Mappa o foto dell'ingresso</div>
+  </section>
+  <footer class="site-footer">
+    <span>© <span id="year">2026</span> Lionetti Gomme · P. IVA [PARTITA IVA]</span>
+    <a href="#top">Torna su</a>
+  </footer>
+</div>
+
+</body>
+</html>
