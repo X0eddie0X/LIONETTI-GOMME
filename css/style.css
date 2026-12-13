@@ -89,10 +89,12 @@ button.btn--primary { padding: 0 28px; }
   display: flex;
   align-items: center;
   justify-content: center;
+  height: auto;
   object-fit: cover;
   font-size: 15px;
 }
 .picture--hero { aspect-ratio: 5 / 4; background: var(--sand-dark); color: var(--ink-muted); }
+.picture--story { aspect-ratio: 5 / 4; background: var(--sand-dark); }
 .picture--map { aspect-ratio: 4 / 3; background: var(--night-card); color: var(--night-text); }
 
 /* Testata */
@@ -197,6 +199,22 @@ h1 {
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C2541B' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
+/* Storia */
+.story { background: var(--sand); }
+.story__inner {
+  padding-top: 96px;
+  padding-bottom: 96px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
+  gap: 48px;
+  align-items: center;
+}
+.story__text { display: flex; flex-direction: column; gap: 24px; }
+.timeline li { display: grid; grid-template-columns: 116px 1fr; gap: 16px; align-items: baseline; padding: 18px 0; border-top: 1px solid #CFC4B6; }
+.timeline h3 { font-family: var(--display); font-stretch: 110%; font-weight: 800; font-size: 24px; color: var(--rust-dark); }
+.timeline p { font-size: 18px; line-height: 1.5; color: var(--ink-soft); }
+.story__today { font-size: 18px; line-height: 1.5; font-weight: 600; }
+
 /* Misura */
 .size { background: var(--ink); color: var(--cream); }
 .size__inner { padding-top: 96px; padding-bottom: 96px; display: flex; flex-direction: column; gap: 40px; }
@@ -295,6 +313,7 @@ h1 {
 .chips button, .days button { border: 1.5px solid var(--field-line); background: #FFF; color: var(--ink); }
 .chips [aria-pressed="true"], .days [aria-pressed="true"] { border-color: var(--rust); background: var(--rust); color: #FFF; }
 .days { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.chips button:disabled { opacity: .45; cursor: not-allowed; }
 .days button {
   min-height: 88px;
   padding: 10px 6px;

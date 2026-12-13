@@ -222,6 +222,7 @@
       function (h) { booking.half = h; })
   ];
   var sizeChips = $('chips-size').children;
+  var halfChips = $('chips-half').children;
 
   function dayText() {
     return days[booking.day].toLocaleDateString('it-IT', { weekday: 'long', day: 'numeric', month: 'long' });
@@ -233,6 +234,11 @@
   }
 
   function renderBooking() {
+    // Il sabato l'officina chiude alle 13.
+    var saturday = days[booking.day].getDay() === 6;
+    if (saturday) booking.half = 'Mattina';
+    halfChips[1].disabled = saturday;
+
     chipGroups.forEach(function (update) { update(); });
     sizeChips[0].textContent = 'Uso ' + tireCode();
     sizeChips[1].textContent = 'Non la so';
@@ -289,7 +295,7 @@
     if (booking.step !== 4 || sending || !contactsOk()) return;
 
     if (!BOOKING_ENDPOINT) {
-      showError('La prenotazione online non è ancora attiva: la richiesta non è stata inviata. Chiamaci al numero che trovi in fondo alla pagina.');
+      showError('La prenotazione online non è ancora attiva: la richiesta non è stata inviata. Chiamaci allo 06 5818213.');
       return;
     }
 
@@ -319,7 +325,7 @@
     }).catch(function () {
       sending = false;
       renderBooking();
-      showError('Non siamo riusciti a inviare la richiesta. Riprova tra poco oppure chiamaci.');
+      showError('Non siamo riusciti a inviare la richiesta. Riprova tra poco oppure chiamaci allo 06 5818213.');
     });
   });
 
